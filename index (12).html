@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MEDiMiND - Medical Reminder Service</title>
+<meta name="theme-color" content="#059669">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="top">
+  <div class="brand">
+    <span class="logo">
+      <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="mediGrad" x1="6" y1="54" x2="58" y2="10" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#059669"/>
+            <stop offset="100%" stop-color="#0d9488"/>
+          </linearGradient>
+        </defs>
+        <path d="M26 15C21 10 11 12 10 22C9 33 21 43 32 52C36 48.5 40 45 43.5 41.5" stroke="url(#mediGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M38 15C42 11 49 12 52 18" stroke="url(#mediGrad)" stroke-width="4" stroke-linecap="round"/>
+        <path d="M25 22C20 24.5 18 30.5 20.5 35.5C23 40.5 29 42.5 34 40C37.5 38.2 39.5 34.5 39.5 30.5" stroke="url(#mediGrad)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M30 25V31L25.5 34" stroke="url(#mediGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M30 11C27.5 11 26 12.8 26 15V18L24.5 19.5H35.5L34 18V15C34 12.8 32.5 11 30 11Z" fill="url(#mediGrad)"/>
+        <circle cx="30" cy="21" r="1.5" fill="url(#mediGrad)"/>
+        <path d="M30 7V8.5M24 9L25 10.2M36 9L35 10.2" stroke="url(#mediGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M47 22H52V28H58V33H52V39H47V33H41V28H47V22Z" fill="#ffffff" stroke="url(#mediGrad)" stroke-width="3" stroke-linejoin="round"/>
+      </svg>
+    </span>
+    <div>
+      <div class="bn">MED<span>i</span>M<span>i</span>ND</div>
+    </div>
+  </div>
+  <div class="top-actions" id="topActions" style="display:none"></div>
+</header>
+<div id="drawerHost"></div>
+<div id="alert"></div>
+<div id="view"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
